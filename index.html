@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kamohelo Maphisa | Cloud & Cybersecurity Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Noise overlay -->
+<div class="noise"></div>
+
+<!-- Animated grid background -->
+<div class="grid-bg"></div>
+
+<nav class="navbar">
+  <a href="#" class="logo">KM<span class="logo-dot">.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="assets/Kamohelo Gift Maphisa_General.docx" class="nav-cta" target="_blank">Download CV</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-badge">
+    <span class="badge-dot"></span>
+    Available for opportunities
+  </div>
+  <h1 class="hero-title">
+    <span class="line-1">Cloud &</span>
+    <span class="line-2">Cybersecurity</span>
+    <span class="line-3">Engineer<span class="title-accent">.</span></span>
+  </h1>
+  <p class="hero-sub">
+    CS & Informatics graduate — building scalable,<br>secure cloud solutions with AWS technologies.
+  </p>
+  <div class="hero-actions">
+    <a href="#projects" class="btn-primary">View Projects</a>
+    <a href="https://github.com/Maphisakam85" target="_blank" class="btn-ghost">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+      GitHub
+    </a>
+  </div>
+  <div class="hero-scroll">
+    <span>scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</header>
+
+<section id="about" class="section about-section">
+  <div class="section-label">01 — About</div>
+  <div class="about-grid">
+    <div class="about-left">
+      <h2 class="section-title">Designing secure<br>infrastructure<br>for modern orgs.</h2>
+    </div>
+    <div class="about-right">
+      <p>I specialize in cloud computing, cybersecurity monitoring, and data analytics within cloud environments. I've built multiple AWS-based projects involving data pipelines, security monitoring, and system architecture.</p>
+      <p>My goal is to design, secure, and manage cloud infrastructure while continuously expanding my knowledge in cybersecurity, automation, and cloud architecture.</p>
+      <div class="skills-tags">
+        <span>AWS</span><span>Cloud Security</span><span>Data Pipelines</span><span>SQL</span><span>System Architecture</span><span>Security Monitoring</span><span>UML</span><span>AI Automation</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section projects-section">
+  <div class="section-label">02 — Projects</div>
+  <h2 class="section-title">Selected Work</h2>
+  <div class="projects-grid">
+
+    <!-- SENTINEL — full-width featured card -->
+    <div class="project-card sentinel-card" data-num="00" style="grid-column: 1 / -1;">
+      <div class="card-top">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div class="card-tag" style="color:#f6ad55;letter-spacing:.12em;">Full-Stack · Security Ops</div>
+          <span style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.1em;color:#080c14;background:#f6ad55;padding:3px 10px;border-radius:4px;font-weight:500;">FEATURED</span>
+        </div>
+        <div class="card-links-row">
+          <span style="font-family:'DM Mono',monospace;font-size:10px;color:#64748b;letter-spacing:.05em;"><a href="http://sentinal-security.s3-website.eu-north-1.amazonaws.com/">Landing page</a></span>
+        </div>
+      </div>
+
+      <!--  SCREENSHOT PREVIEW -->
+      <div class="sentinel-preview-wrap">
+        <div class="sentinel-preview-tabs">
+          <span class="preview-tab active" onclick="switchTab(this,'sentinel-admin.jpeg')">Admin Portal</span>
+          <span class="preview-tab" onclick="switchTab(this,'sentinel-supervisor.jpeg')">Supervisor</span>
+          <span class="preview-tab" onclick="switchTab(this,'sentinel-guard.jpeg')">Guard Portal</span>
+        </div>
+        <div class="sentinel-img-frame">
+          <img
+            id="sentinel-img"
+            src="assets/sentinel-admin.jpeg"
+            alt="Sentinel Admin Portal dashboard screenshot"
+            class="sentinel-screenshot"
+            onerror="this.closest('.sentinel-img-frame').classList.add('empty')"
+          />
+          <div class="sentinel-img-placeholder">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <p>Drop your screenshot here</p>
+            <code>assets/sentinel-guard.jpeg</code>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;margin-top:28px;">
+        <div>
+          <h3 style="font-size:28px;letter-spacing:-0.5px;margin-bottom:14px;">Sentinel <span style="color:#f6ad55;">—</span> Security Operations Management System</h3>
+          <p style="margin-bottom:16px;">A full-stack security workforce management platform built for a startup security company — digitizing and optimizing guard operations across multiple sites. Replaces manual, paper-based processes with a centralized, scalable digital system.</p>
+          <p style="color:#94a3b8;font-size:13px;">Multi-role architecture with dedicated portals for Admins, Supervisors, and Guards, all connected through a shared real-time data layer.</p>
+        </div>
+        <div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <div class="sentinel-feature">
+              <div class="sentinel-feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <span>Admin Portal</span>
+              <p>Central command for guards, sites, shifts & deployments</p>
+            </div>
+            <div class="sentinel-feature">
+              <div class="sentinel-feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <span>Supervisor Dashboard</span>
+              <p>Real-time guard activity & incident reporting</p>
+            </div>
+            <div class="sentinel-feature">
+              <div class="sentinel-feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <span>Guard Portal</span>
+              <p>Shift assignments, checklists & task tracking</p>
+            </div>
+            <div class="sentinel-feature">
+              <div class="sentinel-feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <span>Real-time Sync</span>
+              <p>Live data across all roles & sites</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-num="01">
+      <div class="card-top">
+        <div class="card-tag">Cloud Architecture</div>
+        <a href="https://github.com/Maphisakam85/student-management-system-aws.git" target="_blank" class="card-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+      <h3>AWS Student Management System</h3>
+      <p>Cloud-ready student management system designed with UML architecture, database modeling, and scalable cloud infrastructure planning.</p>
+    </div>
+
+    <div class="project-card featured" data-num="02">
+      <div class="card-top">
+        <div class="card-tag">Analytics · Serverless</div>
+        <a href="https://github.com/Maphisakam85/AWS-cloud-sales-analytics-pipeline.git" target="_blank" class="card-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+      <h3>AWS Cloud Sales Analytics Pipeline</h3>
+      <p>Serverless analytics pipeline using cloud storage, SQL querying, and data visualization to analyze sales data and generate business insights.</p>
+    </div>
+
+    <div class="project-card" data-num="03">
+      <div class="card-top">
+        <div class="card-tag">AI · Automation</div>
+        <div class="card-links-row">
+          <a href="https://github.com/Maphisakam85/student-AI-assist-system.git" target="_blank" class="card-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="http://studentassistantai.s3-website.eu-north-1.amazonaws.com/" target="_blank" class="card-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+      <h3>Student AI Assist System</h3>
+      <p>AI-powered automation platform simulating a digital assistant that supports students with information retrieval, task automation, and workflow-based responses.</p>
+    </div>
+
+    <div class="project-card" data-num="04">
+      <div class="card-top">
+        <div class="card-tag">Security · Monitoring</div>
+        <a href="https://github.com/Maphisakam85/aws-cloud-security-monitoring-system.git" target="_blank" class="card-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+      <h3>Cloud Security Monitoring System</h3>
+      <p>Security monitoring pipeline analyzing cloud access logs to detect suspicious behavior, failed logins, and unusual activity patterns in real time.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="certifications" class="section certs-section">
+  <div class="section-label">03 — Certifications</div>
+  <h2 class="section-title">Credentials</h2>
+  <div class="certs-grid">
+    <div class="cert-card earned">
+      <div class="cert-status">Earned</div>
+      <div class="cert-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15l-4 4 1-4-4-1 3-3-1-4 3 2 2-3 2 3 3-2-1 4 3 3-4 1 1 4z"/></svg>
+      </div>
+      <h3>AWS AI Practitioner</h3>
+      <p>Udacity — 2026</p>
+    </div>
+    <div class="cert-card in-progress">
+      <div class="cert-status">In Progress</div>
+      <div class="cert-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      </div>
+      <h3>AWS Certified Cloud Practitioner</h3>
+      <p>Amazon Web Services</p>
+    </div>
+    <div class="cert-card planned">
+      <div class="cert-status">Planned</div>
+      <div class="cert-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>CompTIA Security+</h3>
+      <p>CompTIA</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact-section">
+  <div class="section-label">04 — Contact</div>
+  <div class="contact-inner">
+    <h2 class="contact-title">Let's build<br>something<br>secure.</h2>
+    <div class="contact-details">
+      <a href="mailto:kaymoomonice@gmail.com" class="contact-item">
+        <span class="contact-label">Email</span>
+        <span>kaymoomonice@gmail.com</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+      </a>
+      <a href="tel:0672250563" class="contact-item">
+        <span class="contact-label">Mobile</span>
+        <span>067 225 0563</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/kamohelo-maphisa-51694128a" target="_blank" class="contact-item">
+        <span class="contact-label">LinkedIn</span>
+        <span>Kamohelo Maphisa</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+      </a>
+      <a href="https://github.com/Maphisakam85" target="_blank" class="contact-item">
+        <span class="contact-label">GitHub</span>
+        <span>Maphisakam85</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="logo">KM<span class="logo-dot">.</span></span>
+    <p>© 2026 Kamohelo Gift Maphisa</p>
+    <a href="https://github.com/Maphisakam85" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
