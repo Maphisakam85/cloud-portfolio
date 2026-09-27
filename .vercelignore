@@ -1,0 +1,9 @@
+.git
+.vscode
+.agents
+.codex
+AGENTS.md
+assets/*.docx
+*.png
+.env*
+verify-portfolio.cjs
